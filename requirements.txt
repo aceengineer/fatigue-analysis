@@ -1,0 +1,12 @@
+# ABOUTME: Python dependencies for fatigue analysis library.
+# ABOUTME: Core library has minimal dependencies; test extras listed separately.
+
+# Core dependencies (none required - pure Python implementation)
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional dependencies for advanced features
+numpy>=1.20.0  # For array operations in large-scale analysis
+matplotlib>=3.5.0  # For S-N curve plotting
